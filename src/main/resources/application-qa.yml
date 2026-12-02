@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://viaduct.proxy.rlwy.net:59245/store_spring_boot_qa
+    username: postgres
+    password: ${DB_PASSWORD_QA}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        boot:
+          allow_jdbc_metadata_access: require
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.store: DEBUG
+
