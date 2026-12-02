@@ -1,7 +1,9 @@
 spring:
+  config:
+    import: optional:file:.env[.properties]
   datasource:
-    url: jdbc:postgresql://viaduct.proxy.rlwy.net:59245/store_spring_boot_prd
-    username: postgres
+    url: ${DATASOURCE_URL}
+    username: ${DATASOURCE_USERNAME}
     password: ${DB_PASSWORD_PRD}
     driver-class-name: org.postgresql.Driver
   jpa:
