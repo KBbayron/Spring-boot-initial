@@ -1,5 +1,7 @@
 spring:
+  config:
+    import: optional:file:.env[.properties]
   application:
-    name: ${SERVER.NAME}
+    name: ${SERVER_NAME}
   profiles:
-    active: prd
+    active: ${ENVIRONMENT}

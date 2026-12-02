@@ -90,6 +90,8 @@ store-api/                                  <-- Project root directory
 
 ## Encrypt the password
 
+
+
 ```bash
 # Example
 # mvn jasypt:encrypt-value -Djasypt.encryptor.password=YOUR_MASTER-KEY-Djasypt.plugin.value= YOUR_REAL-PASSWORD

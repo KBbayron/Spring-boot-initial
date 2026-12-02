@@ -1,7 +1,9 @@
 spring:
+  config:
+    import: optional:file:.env[.properties]
   datasource:
-    url: jdbc:postgresql://viaduct.proxy.rlwy.net:59245/store_spring_boot_qa
-    username: postgres
+    url: ${DATASOURCE_URL}
+    username: ${DATASOURCE_USERNAME}
     password: ${DB_PASSWORD_QA}
     driver-class-name: org.postgresql.Driver
   jpa:
@@ -14,8 +16,14 @@ spring:
         boot:
           allow_jdbc_metadata_access: require
 
+jasypt:
+  encryptor:
+    password: ${JASYPT_ENCRYPTOR_PASSWORD}
+    algorithm: PBEWithHMACSHA512AndAES_256
+    iv-generator-classname: org.jasypt.iv.RandomIvGenerator
+    
 server:
-  port: 8080
+  port: ${PORT}
 
 logging:
   level:

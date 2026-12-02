@@ -16,8 +16,11 @@ spring:
         boot:
           allow_jdbc_metadata_access: require
 
-server:
-  port: 3000
+jasypt:
+  encryptor:
+    password: ${JASYPT_ENCRYPTOR_PASSWORD}
+    algorithm: PBEWithHMACSHA512AndAES_256
+    iv-generator-classname: org.jasypt.iv.RandomIvGenerator
 
 logging:
   level:
