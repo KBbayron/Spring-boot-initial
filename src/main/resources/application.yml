@@ -1,5 +1,7 @@
 spring:
+  config:
+    import: optional:file:.env[.properties]
   application:
-    name: store-api
+    name: ${SERVER_NAME}
   profiles:
-    active: dev
+    active: ${ENVIRONMENT}
