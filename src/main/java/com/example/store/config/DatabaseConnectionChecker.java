@@ -19,6 +19,7 @@ public class DatabaseConnectionChecker implements CommandLineRunner {
             jdbcTemplate.execute("SELECT 1");
             System.out.println("===============================================");
             System.out.println("DATABASE CONNECTION SUCCESSFULLY ESTABLISHED");
+            System.out.println("DATABASE NAME: " + jdbcTemplate.getDataSource().getConnection().getCatalog());
             System.out.println("===============================================");
         } catch (Exception e) {
             System.err.println("===============================================");

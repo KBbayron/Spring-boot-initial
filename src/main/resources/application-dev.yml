@@ -16,9 +16,6 @@ spring:
         boot:
           allow_jdbc_metadata_access: require
 
-server:
-  port: ${PORT}
-
 jasypt:
   encryptor:
     password: ${JASYPT_ENCRYPTOR_PASSWORD}
