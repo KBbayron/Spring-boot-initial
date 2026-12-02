@@ -6,13 +6,13 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class DatabaseConnectionChecker implements CommandLineRunner {
-
+    // Inject JdbcTemplate to check database connectivity
     private final JdbcTemplate jdbcTemplate;
-
+    // Constructor injection of JdbcTemplate to check database connectivity
     public DatabaseConnectionChecker(JdbcTemplate jdbcTemplate) {
         this.jdbcTemplate = jdbcTemplate;
     }
-
+    // Creates the run method
     @Override
     public void run(String... args) throws Exception {
         try {
