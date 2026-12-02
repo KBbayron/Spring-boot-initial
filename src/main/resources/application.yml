@@ -1,5 +1,5 @@
 spring:
   application:
-    name: store-api
+    name: ${SERVER.NAME}
   profiles:
     active: prd
