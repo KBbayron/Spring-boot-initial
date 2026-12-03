@@ -1,6 +1,4 @@
 spring:
-  config:
-    import: optional:file:.env[.properties]
   datasource:
     url: ${DATASOURCE_URL}
     username: ${DATASOURCE_USERNAME}
@@ -21,12 +19,8 @@ jasypt:
     password: ${JASYPT_ENCRYPTOR_PASSWORD}
     algorithm: PBEWithHMACSHA512AndAES_256
     iv-generator-classname: org.jasypt.iv.RandomIvGenerator
-    
-server:
-  port: ${PORT}
 
 logging:
   level:
     root: INFO
     com.example.store: DEBUG
-

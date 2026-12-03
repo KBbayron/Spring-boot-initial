@@ -94,9 +94,9 @@ store-api/                                  <-- Project root directory
 
 ```bash
 # Example
-# mvn jasypt:encrypt-value -Djasypt.encryptor.password=YOUR_MASTER-KEY-Djasypt.plugin.value= YOUR_REAL-PASSWORD
+# mvn jasypt:encrypt-value -Djasypt.encryptor.password=<realpassword> -Djasypt.plugin.value=<key> -Djasypt.encryptor.algorithm=PBEWithHMACSHA512AndAES_256 -Djasypt.encryptor.ivGeneratorClassname=org.jasypt.iv.RandomIvGenerator
 
-mvn jasypt:encrypt-value -Djasypt.encryptor.password=hF6O5a24i6JjT0q6 -Djasypt.plugin.value=BFuXdweouDCtHRsnICsYDNFQtQncNPiJ
+mvn jasypt:encrypt-value -Djasypt.encryptor.password=aF2O5a64e6JjP0q1 -Djasypt.plugin.value=BFudweoCRsIncNiJ -Djasypt.encryptor.algorithm=PBEWithHMACSHA512AndAES_256 -Djasypt.encryptor.ivGeneratorClassname=org.jasypt.iv.RandomIvGenerator
 ```
 ### Retunrs 
 
